@@ -1,4 +1,4 @@
-# Ejercicio Relacional
+# Ejercicios Entidas-Relación
 
 ## Ejercicio 1
 ![Solución EJ1](/img/ER/EJERCICIO%201.drawio.png)
