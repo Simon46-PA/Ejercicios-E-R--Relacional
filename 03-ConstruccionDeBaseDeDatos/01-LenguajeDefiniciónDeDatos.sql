@@ -62,3 +62,34 @@ CREATE TABLE profesor(
 	CONSTRAINT pk_profesor
 	PRIMARY KEY (profesor_id)
 );
+
+
+
+
+CREATE TABLE categoria(
+	categoria_id INT NOT NULL PRIMARY KEY IDENTITY (1,1),
+	nombre VARCHAR (20) NOT NULL UNIQUE,
+	activo BIT NOT NULL
+);
+GO
+
+INSERT INTO categoria
+VALUES (UPPER('carnes frias'),1);
+
+INSERT INTO categoria
+VALUES (UPPER('carnes frias'),1);
+
+DROP TABLE categoria (
+	categoria_id INT NOT NULL PRIMARY KEY IDENTITY (1,1)
+	nombre VARCHAR (20) NOT NULL
+	activo BIT NOT NULL
+	CONSTRAINT pk_categoria
+	PRIMARY KEY (categoria_id),
+	CONSTRAINT uq_categoria_nombre
+	UNIQUE(nombre)
+);
+GO
+
+
+-- TODO: CREAR LAS TABLAS DE LAS OTRAS DOS FORMAS
+-- TODO: CHECK
