@@ -110,3 +110,12 @@ La razon en que funcione de forma consistente en **SQL SERVER, MYSQL o MARIADB**
 - ck (check)
 - df (default)
 - ix (index)
+
+## ALTER
+
+Permite modificar una tabla existente
+
+Puede:
+
+- Agregar Columnas
+- Eliminar Columnas
